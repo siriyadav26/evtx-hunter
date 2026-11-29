@@ -1,0 +1,19 @@
+id: scheduled_task_4698
+title: Suspicious Scheduled Task Created
+severity: high
+tactic: Persistence
+technique: T1053.005
+event_id: 4698
+detection:
+  any_of:
+    - field: TaskContent
+      contains:
+        - 'powershell'
+        - 'cmd.exe'
+        - 'mshta'
+        - 'AppData'
+        - 'Temp'
+        - 'Users\Public'
+summary: "Suspicious scheduled task: {TaskName}"
+detail: "TaskContent contains suspicious indicator"
+user_field: SubjectUserName

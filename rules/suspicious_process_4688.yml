@@ -1,0 +1,29 @@
+id: suspicious_process_4688
+title: Suspicious Process Creation (LOLBins / Encoded Command)
+severity: high
+tactic: Execution
+technique: T1059.001, T1218
+event_id: 4688
+detection:
+  any_of:
+    - field: NewProcessName
+      endswith:
+        - '\powershell.exe'
+        - '\pwsh.exe'
+        - '\cmd.exe'
+        - '\mshta.exe'
+        - '\certutil.exe'
+        - '\rundll32.exe'
+        - '\regsvr32.exe'
+    - field: CommandLine
+      contains:
+        - '-enc'
+        - '-encodedcommand'
+        - 'frombase64string'
+        - 'invoke-expression'
+        - 'iex('
+        - 'downloadstring'
+        - '-urlcache'
+summary: "Suspicious process creation: {NewProcessName}"
+detail: "CommandLine={CommandLine}"
+user_field: SubjectUserName

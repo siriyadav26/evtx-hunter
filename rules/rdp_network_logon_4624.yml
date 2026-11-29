@@ -1,0 +1,24 @@
+id: rdp_network_logon_4624
+title: RDP / Network Logon Detected
+severity: medium
+tactic: Lateral Movement
+technique: T1021.001
+event_id: 4624
+detection:
+  all_of:
+    - field: LogonType
+      equals:
+        - '10'
+        - '3'
+  exclude:
+    - field: TargetUserName
+      endswith:
+        - '$'
+    - field: IpAddress
+      equals:
+        - '-'
+        - '127.0.0.1'
+        - '::1'
+summary: "Network/RDP logon by {TargetUserName} (LogonType={LogonType})"
+detail: "IpAddress={IpAddress} WorkstationName={WorkstationName}"
+user_field: TargetUserName

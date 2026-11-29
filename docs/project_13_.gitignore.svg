@@ -1,0 +1,91 @@
+<svg class="rich-terminal" viewBox="0 0 1726 245.2" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-3240412647-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-3240412647-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-3240412647-r1 { fill: #68a0b3 }
+.terminal-3240412647-r2 { fill: #c5c8c6 }
+.terminal-3240412647-r3 { fill: #c5c8c6;font-weight: bold }
+.terminal-3240412647-r4 { fill: #e3e3dd;font-weight: bold }
+.terminal-3240412647-r5 { fill: #656660 }
+.terminal-3240412647-r6 { fill: #f8f8f2 }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-3240412647-clip-terminal">
+      <rect x="0" y="0" width="1707.0" height="194.2" />
+    </clipPath>
+    <clipPath id="terminal-3240412647-line-0">
+    <rect x="0" y="1.5" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3240412647-line-1">
+    <rect x="0" y="25.9" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3240412647-line-2">
+    <rect x="0" y="50.3" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3240412647-line-3">
+    <rect x="0" y="74.7" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3240412647-line-4">
+    <rect x="0" y="99.1" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3240412647-line-5">
+    <rect x="0" y="123.5" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3240412647-line-6">
+    <rect x="0" y="147.9" width="1708" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1724" height="243.2" rx="8"/><text class="terminal-3240412647-title" fill="#c5c8c6" text-anchor="middle" x="862" y="27">project_13_.gitignore</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-3240412647-clip-terminal)">
+    <rect fill="#272822" x="0" y="74.7" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="24.4" y="74.7" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="48.8" y="74.7" width="73.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="122" y="74.7" width="1586" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="0" y="99.1" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="24.4" y="99.1" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="48.8" y="99.1" width="146.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="195.2" y="99.1" width="1512.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="0" y="123.5" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="24.4" y="123.5" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="48.8" y="123.5" width="170.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="219.6" y="123.5" width="1488.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="0" y="147.9" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="24.4" y="147.9" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="48.8" y="147.9" width="170.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="219.6" y="147.9" width="1488.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="0" y="172.3" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="24.4" y="172.3" width="24.4" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="48.8" y="172.3" width="134.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#272822" x="183" y="172.3" width="1525" height="24.65" shape-rendering="crispEdges"/>
+    <g class="terminal-3240412647-matrix">
+    <text class="terminal-3240412647-r1" x="0" y="20" textLength="170.8" clip-path="url(#terminal-3240412647-line-0)">╭────────────╮</text><text class="terminal-3240412647-r2" x="1708" y="20" textLength="12.2" clip-path="url(#terminal-3240412647-line-0)">
+</text><text class="terminal-3240412647-r1" x="0" y="44.4" textLength="12.2" clip-path="url(#terminal-3240412647-line-1)">│</text><text class="terminal-3240412647-r3" x="24.4" y="44.4" textLength="122" clip-path="url(#terminal-3240412647-line-1)">.gitignore</text><text class="terminal-3240412647-r1" x="158.6" y="44.4" textLength="12.2" clip-path="url(#terminal-3240412647-line-1)">│</text><text class="terminal-3240412647-r2" x="1708" y="44.4" textLength="12.2" clip-path="url(#terminal-3240412647-line-1)">
+</text><text class="terminal-3240412647-r1" x="0" y="68.8" textLength="170.8" clip-path="url(#terminal-3240412647-line-2)">╰────────────╯</text><text class="terminal-3240412647-r2" x="1708" y="68.8" textLength="12.2" clip-path="url(#terminal-3240412647-line-2)">
+</text><text class="terminal-3240412647-r5" x="24.4" y="93.2" textLength="24.4" clip-path="url(#terminal-3240412647-line-3)">1&#160;</text><text class="terminal-3240412647-r6" x="48.8" y="93.2" textLength="73.2" clip-path="url(#terminal-3240412647-line-3)">.venv/</text><text class="terminal-3240412647-r2" x="1708" y="93.2" textLength="12.2" clip-path="url(#terminal-3240412647-line-3)">
+</text><text class="terminal-3240412647-r5" x="24.4" y="117.6" textLength="24.4" clip-path="url(#terminal-3240412647-line-4)">2&#160;</text><text class="terminal-3240412647-r6" x="48.8" y="117.6" textLength="146.4" clip-path="url(#terminal-3240412647-line-4)">__pycache__/</text><text class="terminal-3240412647-r2" x="1708" y="117.6" textLength="12.2" clip-path="url(#terminal-3240412647-line-4)">
+</text><text class="terminal-3240412647-r5" x="24.4" y="142" textLength="24.4" clip-path="url(#terminal-3240412647-line-5)">3&#160;</text><text class="terminal-3240412647-r6" x="48.8" y="142" textLength="170.8" clip-path="url(#terminal-3240412647-line-5)">.pytest_cache/</text><text class="terminal-3240412647-r2" x="1708" y="142" textLength="12.2" clip-path="url(#terminal-3240412647-line-5)">
+</text><text class="terminal-3240412647-r5" x="24.4" y="166.4" textLength="24.4" clip-path="url(#terminal-3240412647-line-6)">4&#160;</text><text class="terminal-3240412647-r6" x="48.8" y="166.4" textLength="170.8" clip-path="url(#terminal-3240412647-line-6)">samples/*.evtx</text><text class="terminal-3240412647-r2" x="1708" y="166.4" textLength="12.2" clip-path="url(#terminal-3240412647-line-6)">
+</text><text class="terminal-3240412647-r5" x="24.4" y="190.8" textLength="24.4" clip-path="url(#terminal-3240412647-line-7)">5&#160;</text><text class="terminal-3240412647-r6" x="48.8" y="190.8" textLength="134.2" clip-path="url(#terminal-3240412647-line-7)">alerts.json</text><text class="terminal-3240412647-r2" x="1708" y="190.8" textLength="12.2" clip-path="url(#terminal-3240412647-line-7)">
+</text>
+    </g>
+    </g>
+</svg>

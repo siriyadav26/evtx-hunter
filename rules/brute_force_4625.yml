@@ -1,0 +1,19 @@
+id: brute_force_4625
+title: Brute Force Failed Logon Burst
+severity: high
+tactic: Credential Access
+technique: T1110
+event_id: 4625
+detection:
+  all_of:
+    - field: TargetUserName
+      contains:
+        - ''
+aggregation:
+  type: sliding_window
+  window_seconds: 60
+  threshold: 5
+  group_by: TargetUserName
+summary: "Brute-force burst against {TargetUserName}"
+detail: "Failed logons={count} within {window_seconds}s from IpAddress={IpAddress}"
+user_field: TargetUserName

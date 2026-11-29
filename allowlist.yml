@@ -1,0 +1,19 @@
+# Benign/noisy events to suppress before alerting
+suppress:
+  SubjectUserName:
+    equals:
+      - SYSTEM
+      - LOCAL SERVICE
+      - NETWORK SERVICE
+      - DESKTOP-E9RCUO5$
+  TargetUserName:
+    equals:
+      - SYSTEM
+      - DWM-1
+      - UMFD-0
+      - UMFD-1
+  NewProcessName:
+    contains:
+      - '\Windows\System32\svchost.exe'
+      - '\Windows\System32\RuntimeBroker.exe'
+      - '\Windows\System32\backgroundTaskHost.exe'
